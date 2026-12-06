@@ -3,6 +3,10 @@ All notable changes to this project documented here.
 
 ## [Released]
 
+## [1.12.11](https://www.nuget.org/packages/GmailHelper/1.12.11) - 2026-12-06
+### Changed
+- Gmail API dependency update ('1.74.0.4162' -> '1.75.0.4225')
+
 ## [1.12.10](https://www.nuget.org/packages/GmailHelper/1.12.10) - 2026-10-24
 ### Changed
 - Gmail API dependency update ('1.74.0.4148' -> '1.74.0.4162')
