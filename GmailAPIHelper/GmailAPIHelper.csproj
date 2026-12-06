@@ -30,7 +30,7 @@ Solution Version:
     <PackageId>GmailHelper</PackageId>
     <RepositoryType>git</RepositoryType>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
-    <PackageReleaseNotes>    1. Gmail API dependency update ('1.74.0.4162' -&gt; '1.75.0.4225').</PackageReleaseNotes>
+    <PackageReleaseNotes>1. Gmail API dependency update ('1.74.0.4162' -&gt; '1.75.0.4225').</PackageReleaseNotes>
             <Version>1.12.11</Version>
   </PropertyGroup>
 
